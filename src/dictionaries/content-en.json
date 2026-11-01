@@ -1,0 +1,63 @@
+{
+  "company": "NileGeo Solutions & Drilling Ltd",
+  "tagline": "Managing Water, Securing the Future",
+  "heroTitle": "Advanced Groundwater & Water Infrastructure Solutions",
+  "heroSubtitle": "Pioneering hydrogeophysical exploration, sustainable borehole drilling, and engineering excellence across South Sudan and East Africa.",
+  "ctaContact": "Contact Us",
+  "ctaServices": "Our Services",
+
+  "about": {
+    "heading": "NileGeo Solutions and Drilling Limited",
+    "subheading": "Managing Water, Securing the Future",
+    "statement": "NileGeo Solutions and Drilling Ltd is a South Sudanese-based engineering and geoscience company specializing in groundwater development, borehole drilling, hydrogeological investigations, geophysical surveys, GIS and remote sensing, environmental consultancy, and water infrastructure solutions. We serve government entities, development partners, private sector clients, and communities across South Sudan and East Africa."
+  },
+
+  "visionMission": {
+    "visionTitle": "Our Vision",
+    "visionText": "To become East Africa's leading provider of integrated groundwater, geoscience, engineering, and environmental solutions recognized for innovation, technical excellence, and sustainable development.",
+    "missionTitle": "Our Mission",
+    "missionText": "To provide reliable, cost-effective, and environmentally responsible groundwater, drilling, geological, geophysical, GIS, remote sensing, and engineering services that improve livelihoods, strengthen water security, and support sustainable development."
+  },
+
+  "values": {
+    "title": "Core Values",
+    "subtitle": "The principles that drive our operational excellence and client commitment.",
+    "items": {
+      "integrity": "Integrity",
+      "professionalism": "Professionalism",
+      "safety": "Safety",
+      "innovation": "Innovation",
+      "quality": "Quality",
+      "accountability": "Accountability",
+      "sustainability": "Sustainability",
+      "clientFocus": "Client Focus"
+    }
+  },
+
+  "services": {
+    "title": "Our Professional Services",
+    "subtitle": "Comprehensive engineering and geoscience solutions tailored for resilient water infrastructure.",
+    "items": {
+      "boreholeDrilling": "Borehole Drilling",
+      "gisRemoteSensing": "GIS and Remote Sensing",
+      "civilInfrastructure": "Civil and Infrastructure Support",
+      "geologicalServices": "Geological Services",
+      "waterQuality": "Water Quality Services",
+      "waterSupply": "Water Supply Systems",
+      "environmentalConsulting": "Environmental Consulting",
+      "surveying": "Surveying",
+      "floodAnalysis": "Flood Analysis"
+    }
+  },
+
+  "footer": {
+    "description": "Leading provider of sustainable groundwater, drilling, and geoscience engineering solutions across South Sudan and East Africa.",
+    "quickLinks": "Quick Links",
+    "servicesTitle": "Services",
+    "contactTitle": "Headquarters",
+    "address": "Juba, Central Equatoria, South Sudan",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
