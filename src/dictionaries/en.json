@@ -6,12 +6,6 @@
   "ctaContact": "Request Consultation",
   "ctaServices": "Explore Services",
 
-  "about": {
-    "heading": "NileGeo Solutions and Drilling Limited",
-    "subheading": "Managing Water, Securing the Future",
-    "statement": "NileGeo Solutions and Drilling Ltd is a South Sudanese-based engineering and geoscience company specializing in groundwater development, borehole drilling, hydrogeological investigations, geophysical surveys, GIS and remote sensing, environmental consultancy, and water infrastructure solutions. We serve government entities, development partners, private sector clients, and communities across South Sudan and East Africa."
-  },
-
   "visionMission": {
     "visionTitle": "Our Vision",
     "visionText": "To become East Africa's leading provider of integrated groundwater, geoscience, engineering, and environmental solutions recognized for innovation, technical excellence, and sustainable development.",
@@ -47,6 +41,71 @@
       "environmentalConsulting": "Environmental Consulting",
       "surveying": "Surveying",
       "floodAnalysis": "Flood Analysis"
+    },
+    "menuItems": {
+      "heading-1-a": [
+        { "name": "one", "href": "#one-href-x" },
+        { "name": "two", "href": "#two-href-y" },
+        { "name": "three", "href": "#three-href-z" }
+      ],
+      "heading-2-b": [
+        { "name": "one", "href": "#one-href-q" },
+        { "name": "two", "href": "#two-href-r" },
+        { "name": "three", "href": "#three-href-s" }
+      ],
+      "heading-3-c": [
+        { "name": "one", "href": "#one-href-m" },
+        { "name": "two", "href": "#two-href-n" },
+        { "name": "three", "href": "#three-href-o" }
+      ]
+    }
+  },
+
+  "about": {
+    "title": "What we are about",
+    "subtitle": "Explore our mission, objectives, and mandates within the national and regional sphere.",
+    "heading": "NileGeo Solutions and Drilling Limited",
+    "subheading": "Managing Water, Securing the Future",
+    "statement": "NileGeo Solutions and Drilling Ltd is a South Sudanese-based engineering and geoscience company specializing in groundwater development, borehole drilling, hydrogeological investigations, geophysical surveys, GIS and remote sensing, environmental consultancy, and water infrastructure solutions. We serve government entities, development partners, private sector clients, and communities across South Sudan and East Africa.",
+    "menuItems": {
+      "heading-1-e": [
+        { "name": "one", "href": "#one-href-b" },
+        { "name": "two", "href": "#two-href-c" },
+        { "name": "three", "href": "#three-href-d" }
+      ],
+      "heading-2-f": [
+        { "name": "one", "href": "#one-href-e" },
+        { "name": "two", "href": "#two-href-f" },
+        { "name": "three", "href": "#three-href-g" }
+      ],
+      "heading-3-g": [
+        { "name": "one", "href": "#one-href-h" },
+        { "name": "two", "href": "#two-href-i" },
+        { "name": "three", "href": "#three-href-j" }
+      ]
+    }
+  },
+
+  "projects": {
+    "title": "Our projects so far",
+    "subtitle": "Projects are completed to the client's satisfaction and ease. explore the list of projects undertaken at NileGeo limited",
+    "menuItems": {
+      "heading-1-1": [
+        {
+          "name": "one",
+          "href": "#one-href-1"
+        },
+        {
+          "name": "two",
+          "href": "#two-hre-2"
+        }
+      ],
+      "heading-2-2": [
+        {
+          "name": "one",
+          "href": "#two-href-a"
+        }
+      ]
     }
   },
 
@@ -58,6 +117,58 @@
     "address": "Juba, Central Equatoria, South Sudan",
     "rights": "All rights reserved.",
     "privacy": "Privacy Policy",
-    "terms": "Terms of Service"
-  }
+    "terms": "Terms of Service",
+    "contact": ["+211920558944", "+211922063162", "+211929784644"],
+    "infoMail": "info@nilegeossd.com"
+  },
+
+  "heroSlides": [
+    {
+      "title": "Advanced Groundwater & Water Infrastructure Solutions",
+      "subtitle": "Pioneering hydrogeophysical exploration, sustainable borehole drilling, and engineering excellence across South Sudan and East Africa.",
+      "image": "/images/image.png"
+    },
+    {
+      "title": "Precision Hydrogeophysical Surveys",
+      "subtitle": "Utilizing state-of-the-art subsurface electromagnetic tomography to accurately delineate high-yield groundwater potential zones.",
+      "image": "/images/geophysical-survey.png"
+    },
+    {
+      "title": "Sustainable Borehole Drilling & Construction",
+      "subtitle": "Engineering robust, high-capacity water wells that secure long-term water security for communities and industry.",
+      "image": "/images/borehole-drilling.png"
+    },
+    {
+      "title": "GIS, Remote Sensing & Environmental Consulting",
+      "subtitle": "Delivering comprehensive geospatial mapping, flood analysis, and rigorous environmental impact assessments.",
+      "image": "/images/gis-mapping.png"
+    },
+    {
+      "title": "Center for Training and Research",
+      "subtitle": "Dedicated to building capacity, advancing knowledge and equipping individuals with practical skills for professional growth.",
+      "image": "/images/training-research.png"
+    }
+  ],
+  "deliverables": [
+    {
+      "image": "/images/borehole-drilling.png",
+      "title": "Borehole Drilling",
+      "context": "Executing robust, high-capacity water well drilling and well management solutions to secure reliable long-term water access for communities and industries."
+    },
+    {
+      "image": "/images/geophysical-survey.png",
+      "title": "Groundwater Survey",
+      "context": "Deploying advanced hydrogeophysical exploration and electromagnetic tomography to accurately delineate high-yield subsurface water potential zones."
+    },
+    {
+      "image": "/images/gis-mapping.png",
+      "title": "GIS and Remote Sensing",
+      "context": "Delivering comprehensive geospatial mapping, topographic spatial analysis, and rigorous environmental data modeling for sustainable project planning."
+    },
+    {
+      "image": "/images/training-research.png",
+      "title": "Training and Research",
+      "context": "Empowering professionals and students through specialized capacity-building programs, technical workshops, and applied hydrogeological research."
+    }
+  ]
 }

@@ -9,7 +9,24 @@
   "about": {
     "heading": "NileGeo Solutions and Drilling Limited",
     "subheading": "Managing Water, Securing the Future",
-    "statement": "NileGeo Solutions and Drilling Ltd is a South Sudanese-based engineering and geoscience company specializing in groundwater development, borehole drilling, hydrogeological investigations, geophysical surveys, GIS and remote sensing, environmental consultancy, and water infrastructure solutions. We serve government entities, development partners, private sector clients, and communities across South Sudan and East Africa."
+    "statement": "NileGeo Solutions and Drilling Ltd is a South Sudanese-based engineering and geoscience company specializing in groundwater development, borehole drilling, hydrogeological investigations, geophysical surveys, GIS and remote sensing, environmental consultancy, and water infrastructure solutions. We serve government entities, development partners, private sector clients, and communities across South Sudan and East Africa.",
+    "menuItems": {
+      "heading-1": [
+        { "name": "one", "href": "#one-href" },
+        { "name": "two", "href": "#two-href" },
+        { "name": "three", "href": "#three-href" }
+      ],
+      "heading-2": [
+        { "name": "one", "href": "#one-href" },
+        { "name": "two", "href": "#two-href" },
+        { "name": "three", "href": "#three-href" }
+      ],
+      "heading-3": [
+        { "name": "one", "href": "#one-href" },
+        { "name": "two", "href": "#two-href" },
+        { "name": "three", "href": "#three-href" }
+      ]
+    }
   },
 
   "visionMission": {
@@ -47,7 +64,38 @@
       "environmentalConsulting": "Environmental Consulting",
       "surveying": "Surveying",
       "floodAnalysis": "Flood Analysis"
-    }
+    },
+    "menuItems": [
+      {
+        "heading-1": [
+          { "name": "one", "href": "#one-href" },
+          { "name": "two", "href": "#two-href" }
+        ],
+        "heading-2": [
+          { "name": "one", "href": "#one-href" },
+          { "name": "two", "href": "#two-href" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "items": {
+      "project-one": "project on borehole drilling",
+      "project-two": "project on training",
+      "project-three": "project on GIS and remote sensing"
+    },
+    "menuItems": [
+      {
+        "heading-1": [
+          { "name": "one", "href": "#one-href" },
+          { "name": "two", "href": "#two-href" }
+        ],
+        "heading-2": [
+          { "name": "one", "href": "#one-href" },
+          { "name": "two", "href": "#two-href" }
+        ]
+      }
+    ]
   },
 
   "footer": {

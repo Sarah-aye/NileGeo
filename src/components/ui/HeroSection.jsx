@@ -1,68 +1,133 @@
+"use client";
+
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
+import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { useCarousel } from "@/hooks/useCarousel";
 
-export default function HeroSection({ dict, lang }) {
+export default function HeroCarousel({ lang = "en", slides = [] }) {
   const isArabic = lang === "ar";
+  const {
+    currentIndex,
+    currentSlide,
+    isFading,
+    handleNext,
+    handlePrev,
+    goToSlide,
+  } = useCarousel(slides, 8000);
+
+  if (!slides || slides.length === 0 || !currentSlide) return null;
 
   return (
-    <section className="relative w-full h-[85vh] min-h-[600px] flex items-center bg-navy overflow-hidden">
+    <div className="relative w-full h-auto py-20 lg:py-28 overflow-hidden">
       {/* Background Image & Gradient Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/image.png"
-          alt="NileGeo Hydrogeological Rig Drilling"
+          key={currentSlide.image}
+          src={currentSlide.image || "/images/image.png"}
+          alt={currentSlide.title}
           fill
           priority
-          className="object-cover opacity-90"
+          className={`object-cover blur-[2px] scale-105 opacity-90 transition-opacity duration-700 ease-in-out ${
+            isFading ? "opacity-0" : "opacity-90"
+          }`}
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 sm:via-navy/80 to-transparent" />
+        {/* Left-to-Right Navy Gradient Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/30 sm:via-navy/20 to-transparent z-1" />
       </div>
 
-      {/* Responsive Content Container */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 w-full py-12">
+      {/* Rotating Content Box */}
+      <div className="relative z-10 max-w-5xl mx-auto px-6 sm:px-8 text-white w-full">
         <div
-          className={`max-w-2xl ${isArabic ? "text-right mr-0 ml-auto" : "text-left"}`}
+          className={`transition-opacity duration-500 ease-in-out ${
+            isFading ? "opacity-0 translate-y-2" : "opacity-100 translate-y-0"
+          }`}
         >
-          {/* Badge */}
-          <span className="inline-block px-3 py-1 mb-4 text-xs font-semibold uppercase tracking-wider text-white bg-armyGreen rounded opacity-0 animate-slide-up-fade">
+          {/* Subtitle / Category Badge */}
+          <div className="inline-flex items-center gap-2 bg-navy-light/80 border border-slate-700/60 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-emerald-400 mb-6 shadow-sm">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse animate-slide-up-fade"></span>
             {isArabic
-              ? "نايل جيو للحلول وحفر الآبار المحدودة"
-              : "NileGeo Solutions & Drilling Ltd"}
-          </span>
+              ? "نايل جيو للحلول الهندسية"
+              : "NileGeo Engineering Solutions"}
+          </div>
 
-          {/* Responsive Heading with Bottom-to-Top Slide-Up Animation */}
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold !text-white leading-[1.15] mb-6 opacity-0 animate-slide-up-fade delay-100">
-            {dict.heroTitle}
+          {/* Main Title */}
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl text-emerald-400 font-extrabold tracking-tight leading-[1.15] mb-6 font-serif animate-slide-up-fade">
+            {currentSlide.title}
           </h1>
 
-          {/* Responsive Subtitle */}
-          <p className="text-base sm:text-lg lg:text-xl text-slate-200 mb-8 leading-relaxed opacity-0 animate-slide-up-fade delay-200">
-            {dict.heroSubtitle}
+          {/* Subtitle Paragraph */}
+          <p className="text-base sm:text-lg lg:text-xl text-slate-300 max-w-2xl leading-relaxed mb-10 font-sans animate-slide-up-fade">
+            {currentSlide.subtitle}
           </p>
 
-          {/* Responsive Action Buttons using the Base UI 'render' prop and nativeButton={false} */}
-          <div className="flex flex-col sm:flex-row gap-4 opacity-0 animate-slide-up-fade delay-300">
+          {/* Action Buttons */}
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 animate-slide-up-fade">
             <Button
               size="lg"
               nativeButton={false}
-              className="w-full sm:w-auto bg-navy hover:bg-navy-hover hover:border-green-400 text-white border border-slate-600 shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-emerald-950 font-medium px-8 py-6 text-base cursor-pointer"
+              className="bg-navy hover:bg-navy-hover hover:border-emerald-400 text-white border border-slate-600 shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-emerald-950/40 font-medium px-8 py-6 text-base cursor-pointer"
               render={<a href="#contact" />}
             >
-              {dict.ctaContact}
+              {isArabic ? "تواصل معنا" : "Request Consultation"}
+              <ArrowRight
+                className={`ml-2 h-4 w-4 ${isArabic ? "rotate-180" : ""}`}
+              />
             </Button>
 
             <Button
               size="lg"
               // variant="outline"
               nativeButton={false}
-              className="w-full sm:w-auto bg-navy hover:bg-navy-hover hover:border-green-400 text-white border-slate-600 shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-emerald-950 font-medium px-8 py-6 text-base cursor-pointer"
+              className="bg-navy hover:bg-navy-hover hover:border-emerald-400 text-white border border-slate-600 shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-emerald-950/40 font-medium px-8 py-6 text-base cursor-pointer "
               render={<a href="#services" />}
             >
-              {dict.ctaServices}
+              {isArabic ? "استكشاف الخدمات" : "Explore Services"}
             </Button>
           </div>
         </div>
+
+        {/* Carousel Controls (Dots & Arrows) */}
+        <div className="flex items-center justify-between mt-16 pt-6 border-t border-slate-800/60">
+          {/* Indicators / Dots */}
+          <div className="flex items-center gap-2">
+            {slides.map((_, idx) => (
+              <button
+                key={idx}
+                onClick={() => goToSlide(idx)}
+                aria-label={`Go to slide ${idx + 1}`}
+                className={`h-2 transition-all duration-300 rounded-full cursor-pointer ${
+                  currentIndex === idx
+                    ? "w-8 bg-emerald-400"
+                    : "w-2 bg-slate-600 hover:bg-slate-400"
+                }`}
+              />
+            ))}
+          </div>
+
+          {/* Manual Arrow Controls */}
+          <div className="flex items-center gap-3">
+            <button
+              onClick={handlePrev}
+              aria-label="Previous slide"
+              className="p-2.5 rounded-full bg-navy-light/60 border border-slate-700 hover:bg-slate-800 text-slate-300 hover:text-white transition-colors cursor-pointer"
+            >
+              <ChevronLeft
+                className={`h-4 w-4 ${isArabic ? "rotate-180" : ""}`}
+              />
+            </button>
+            <button
+              onClick={handleNext}
+              aria-label="Next slide"
+              className="p-2.5 rounded-full bg-navy-light/60 border border-slate-700 hover:bg-slate-800 text-slate-300 hover:text-white transition-colors cursor-pointer"
+            >
+              <ChevronRight
+                className={`h-4 w-4 ${isArabic ? "rotate-180" : ""}`}
+              />
+            </button>
+          </div>
+        </div>
       </div>
-    </section>
+    </div>
   );
 }

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+
 import { Globe, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -11,8 +12,11 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { useState } from "react";
+import ServiceHover from "../navbar-hover/services";
 
-export default function Navbar({ lang = "en" }) {
+export default function Navbar({ lang = "en", dict }) {
+  const [isOpen, setIsOpen] = useState(null);
   const router = useRouter();
   const isArabic = lang === "ar";
 
@@ -24,9 +28,28 @@ export default function Navbar({ lang = "en" }) {
     router.push(segments.join("/"));
   };
 
+  // const preItems = dict.services;
+  // console.log(preItems.menuItems);
+
+  // const items = dict.services?.menuItems?.map((item) => {
+  //   return item;
+  // });
+  const projects = dict.projects?.menuItems ?? {};
+  const about = dict.about?.menuItems ?? {};
+  const items = dict.services?.menuItems ?? {};
+
+  // console.log("items", items);
+  // console.log("about", about);
+  // console.log("projects", projects);
+  // console.log(dict.services?.title);
+
   return (
     <header className="sticky top-0 z-50 w-full border-b border-slate-800 bg-navy text-white">
-      <div className="max-w-7xl mx-auto flex h-20 items-center justify-between px-6 sm:px-8">
+      <div
+        className="max-w-7xl mx-auto flex h-20 items-center justify-between px-6 sm:px-8 hover:cursor-pointer"
+        // onMouseEnter={() => setIsOpen(true)}
+        // onMouseLeave={() => setIsOpen(false)}
+      >
         {/* Brand Title / Logo */}
         <Link href={`/${lang}`} className="flex flex-col">
           <span className="font-extrabold text-lg text-white tracking-wide">
@@ -58,25 +81,108 @@ export default function Navbar({ lang = "en" }) {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
-          <Link
-            href={`/${lang}#services`}
-            className="hover:text-emerald-400 transition-colors"
+        <nav
+          className=" relative h-full hidden md:flex items-center gap-8 text-sm font-medium hover:cursor-pointer"
+          // onMouseEnter={() => setIsOpen(true)}
+          // onMouseLeave={() => setIsOpen(false)}
+        >
+          <div
+            className="relative h-full flex items-center "
+            onMouseEnter={() => setIsOpen("services")}
+            onMouseLeave={() => setIsOpen(null)}
           >
-            {isArabic ? "الخدمات" : "Services"}
-          </Link>
-          <Link
-            href={`/${lang}#projects`}
-            className="hover:text-emerald-400 transition-colors"
+            <Link
+              href={`/${lang}#services`}
+              className="hover:text-emerald-400 transition-colors"
+              // onFocus={() => setIsOpen(true)}
+              aria-expanded={isOpen}
+              aria-haspopup="services"
+              onBlur={(e) => {
+                if (!e.currentTarget.parentElement?.contains(e.relatedTarget)) {
+                  setIsOpen(null);
+                }
+              }}
+            >
+              {isArabic ? "الخدمات" : "Services"}
+            </Link>
+            {isOpen === "services" && (
+              <div
+                className="fixed inset-0 top-20 bottom-50  z-50 "
+                role="menu"
+              >
+                <ServiceHover
+                  items={items}
+                  title={dict.services?.title ?? ""}
+                  body={dict.services?.subtitle ?? ""}
+                  btnText="services"
+                />
+              </div>
+            )}
+          </div>
+          <div
+            className="relative h-full flex items-center"
+            onMouseEnter={() => setIsOpen("projects")}
+            onMouseLeave={() => setIsOpen(null)}
           >
-            {isArabic ? "المشاريع" : "Projects"}
-          </Link>
-          <Link
-            href={`/${lang}#about`}
-            className="hover:text-emerald-400 transition-colors"
+            <Link
+              href={`/${lang}#projects`}
+              className="hover:text-emerald-400 transition-colors"
+              aria-expanded={isOpen}
+              aria-haspopup="projects"
+              onBlur={(e) => {
+                if (!e.currentTarget.parentElement?.contains(e.relatedTarget)) {
+                  setIsOpen(null);
+                }
+              }}
+            >
+              {isArabic ? "المشاريع" : "Projects"}
+            </Link>
+            {isOpen === "projects" && (
+              <div
+                className="fixed inset-0 top-20 bottom-50 z-50  "
+                role="menu"
+              >
+                <ServiceHover
+                  items={projects}
+                  title={dict.projects?.title ?? ""}
+                  body={dict.projects?.subtitle ?? ""}
+                  btnText="projects"
+                />
+              </div>
+            )}
+          </div>
+          <div
+            className="relative h-full flex items-center"
+            onMouseEnter={() => setIsOpen("about")}
+            onMouseLeave={() => setIsOpen(null)}
           >
-            {isArabic ? "عن الشركة" : "About"}
-          </Link>
+            <Link
+              href={`/${lang}#about`}
+              className="hover:text-emerald-400 transition-colors"
+              aria-expanded={isOpen}
+              aria-haspopup="about"
+              onBlur={(e) => {
+                if (!e.currentTarget.parentElement?.contains(e.relatedTarget)) {
+                  setIsOpen(null);
+                }
+              }}
+            >
+              {isArabic ? "عن الشركة" : "About"}
+            </Link>
+            {isOpen === "about" && (
+              <div
+                className="fixed inset-0 top-20 bottom-50  z-50  "
+                role="menu"
+              >
+                <ServiceHover
+                  items={about}
+                  title={dict.about?.title ?? ""}
+                  body={dict.about?.subtitle ?? ""}
+                  btnText="objectives"
+                />
+              </div>
+            )}
+          </div>
 
           {/* Language Switcher Dropdown */}
           <DropdownMenu>
@@ -113,7 +219,10 @@ export default function Navbar({ lang = "en" }) {
           </DropdownMenu>
 
           {/* Action Button */}
-          <Button className="bg-navy hover:bg-navy-hover text-white border border-slate-600 shadow-sm cursor-pointer">
+          <Button
+            className="bg-navy hover:bg-navy-hover text-white border border-slate-600 shadow-sm cursor-pointer"
+            onClick={() => router.push("/contact")}
+          >
             {isArabic ? "تواصل معنا" : "Contact Us"}
           </Button>
         </nav>

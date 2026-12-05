@@ -175,11 +175,21 @@ export default function Footer({ lang = "en", dict = {} }) {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-4 w-4 text-emerald-400 shrink-0" />
-                <span dir="ltr">+211 (0) 900 000 000</span>
+                <div className="flex flex-1 flex-col gap-1">
+                  {dict.footer?.contact.map((c, i) => (
+                    <span
+                      key={i}
+                      dir="ltr"
+                      className={`${isArabic ? "text-right" : "text-left"}`}
+                    >
+                      {c}{" "}
+                    </span>
+                  ))}
+                </div>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-4 w-4 text-emerald-400 shrink-0" />
-                <span>info@nilegeosolutions.com</span>
+                <span>{dict.footer?.infoMail}</span>
               </li>
             </ul>
           </div>

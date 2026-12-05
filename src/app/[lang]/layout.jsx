@@ -13,6 +13,9 @@ export async function generateMetadata({ params }) {
   const { lang } = await params;
   const dict = await getDictionary(lang);
 
+  const items = dict.services?.menuItems;
+  console.log(items);
+
   // console.log(dict);
   return {
     title: `${dict.company} | ${dict.tagline}`,
@@ -38,7 +41,7 @@ export default async function LanguageLayout({ children, params }) {
         className={`bg-white text-slate-800 antialiased ${isRtl ? "font-arabic" : "font-sans"}`}
       >
         <Suspense fallback={<div className="h-20 bg-navy" />}>
-          <Navbar lang={lang} />
+          <Navbar lang={lang} dict={dict} />
           {children}
           {/* Pass lang and dict as props */}
           <Footer lang={lang} dict={dict} />

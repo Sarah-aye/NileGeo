@@ -45,9 +45,10 @@
 
 :root {
   /* NileGeo Color Values */
-  --navy: #0b1b2d;
+  --navy: #09294d;
+  --gray: #060f0c;
   --navy-hover: #142a42;
-  --army-green: #08fc9a;
+  --army-green: #0cc77c;
   --army-green-hover: #223b31;
   --surface-light: #f8fafc;
 
@@ -161,7 +162,7 @@
 }
 
 .animate-slide-up-fade {
-  animation: slideUpFade 0.9s cubic-bezier(0.1, 0.67, 0.9, 0.1) forwards;
+  animation: slideUpFade 0.9s cubic-bezier(0.66, 0.8, 0.3, 1) forwards;
 }
 
 .delay-100 {
