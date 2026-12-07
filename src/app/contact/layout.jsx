@@ -34,7 +34,7 @@ export default async function LanguageLayout({ children, params }) {
       className={`${fontSans.variable} ${fontSerif.variable} ${fontArabic.variable} ${fontMono.variable}`}
     >
       <body
-        className={`bg-white text-slate-800 antialiased ${isRtl ? "font-arabic" : "font-sans"}`}
+        className={`bg-emerald-100 text-slate-800 antialiased ${isRtl ? "font-arabic" : "font-sans"}`}
       >
         <Suspense fallback={<div className="h-20 bg-navy" />}>
           <Navbar lang={lang} dict={dict} />

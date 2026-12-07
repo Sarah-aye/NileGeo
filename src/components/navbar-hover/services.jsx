@@ -18,7 +18,7 @@ export default function ServiceHover({ items, title, body, btnText = "" }) {
             <div key={headings} className="flex flex-col">
               <h4 className="text-black">{headings}</h4>
               {links.map((ele) => (
-                <Link key={ele.href} href={ele.href} className="text-black">
+                <Link key={ele.href} href={ele.href} className="text-black ">
                   {ele.name}
                 </Link>
               ))}

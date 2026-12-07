@@ -87,13 +87,13 @@ export default function Navbar({ lang = "en", dict }) {
           // onMouseLeave={() => setIsOpen(false)}
         >
           <div
-            className="relative h-full flex items-center "
+            className="relative h-full flex items-center px-2 hover:border-b-2 border-emerald-400"
             onMouseEnter={() => setIsOpen("services")}
             onMouseLeave={() => setIsOpen(null)}
           >
             <Link
               href={`/${lang}#services`}
-              className="hover:text-emerald-400 transition-colors"
+              className="hover:text-emerald-400 transition-colors "
               // onFocus={() => setIsOpen(true)}
               aria-expanded={isOpen}
               aria-haspopup="services"
@@ -120,7 +120,7 @@ export default function Navbar({ lang = "en", dict }) {
             )}
           </div>
           <div
-            className="relative h-full flex items-center"
+            className="relative h-full flex items-center px-2 hover:border-b-2 border-emerald-400"
             onMouseEnter={() => setIsOpen("projects")}
             onMouseLeave={() => setIsOpen(null)}
           >
@@ -152,19 +152,22 @@ export default function Navbar({ lang = "en", dict }) {
             )}
           </div>
           <div
-            className="relative h-full flex items-center"
+            className="relative h-full flex items-center px-2 hover:border-b-2 border-emerald-400"
             onMouseEnter={() => setIsOpen("about")}
             onMouseLeave={() => setIsOpen(null)}
           >
             <Link
-              href={`/${lang}#about`}
+              href={`/${lang}/about`}
               className="hover:text-emerald-400 transition-colors"
-              aria-expanded={isOpen}
-              aria-haspopup="about"
+              aria-expanded={isOpen === "about"}
+              aria-haspopup="menu"
               onBlur={(e) => {
                 if (!e.currentTarget.parentElement?.contains(e.relatedTarget)) {
                   setIsOpen(null);
                 }
+              }}
+              onClick={() => {
+                setIsOpen(null);
               }}
             >
               {isArabic ? "عن الشركة" : "About"}
