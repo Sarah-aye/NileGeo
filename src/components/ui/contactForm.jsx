@@ -13,8 +13,19 @@ export default function ContactForm() {
         noValidate
         className="flex flex-col gap-4 w-full max-w-xl mx-auto "
       >
+        {/* Hidden Honeypot Anti-Spam Field */}
+        <input
+          type="text"
+          name="company_website"
+          value={values.company_website ?? ""}
+          onChange={handleChange}
+          className="hidden"
+          tabIndex={-1}
+          autoComplete="off"
+        />
+
         <div className="flex w-full gap-4 ">
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-col gap-2 w-full">
             <label
               htmlFor="firstName"
               className="inline-block text-gray-800 text-sm font-sans font-medium px-2"
@@ -29,16 +40,16 @@ export default function ContactForm() {
               name="firstName"
               required
               type="text"
-              value={values.firstName}
+              value={values.firstName ?? ""}
               onChange={handleChange}
               className="w-full border border-white rounded-full bg-emerald-900 p-2 text-white font-sans text-xl"
             />
-            {errors.name && (
-              <p className="text-sm text-red-600 mt-1">{errors.name}</p>
+            {errors?.firstName && (
+              <p className="text-sm text-red-600 mt-1">{errors.firstName}</p>
             )}
           </div>
 
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-col gap-2 w-full">
             <label
               htmlFor="lastName"
               className="inline-block text-gray-800 text-sm font-sans font-medium px-2"
@@ -53,15 +64,16 @@ export default function ContactForm() {
               name="lastName"
               required
               type="text"
-              value={values.lastName}
+              value={values.lastName ?? ""}
               onChange={handleChange}
               className="w-full border border-white rounded-full bg-emerald-900 p-2 text-white font-sans text-xl"
             />
-            {errors.name && (
-              <p className="text-sm text-red-600 mt-1">{errors.name}</p>
+            {errors?.lastName && (
+              <p className="text-sm text-red-600 mt-1">{errors.lastName}</p>
             )}
           </div>
         </div>
+
         <div className="flex flex-col gap-2">
           <label
             htmlFor="email"
@@ -77,14 +89,15 @@ export default function ContactForm() {
             name="email"
             required
             type="email"
-            value={values.email}
+            value={values.email ?? ""}
             onChange={handleChange}
             className="w-full border border-white rounded-full bg-emerald-900 p-2 text-white font-sans text-xl"
           />
-          {errors.name && (
-            <p className="text-sm text-red-600 mt-1">{errors.name}</p>
+          {errors?.email && (
+            <p className="text-sm text-red-600 mt-1">{errors.email}</p>
           )}
         </div>
+
         <div className="flex flex-col gap-2">
           <label
             htmlFor="message"
@@ -100,30 +113,40 @@ export default function ContactForm() {
             name="message"
             required
             rows={4}
-            value={values.message}
+            value={values.message ?? ""}
             onChange={handleChange}
             className="w-full border border-white rounded-md bg-emerald-900 p-2 text-white font-sans text-xl"
           />
-          {errors.name && (
-            <p className="text-sm text-red-600 mt-1">{errors.name}</p>
+          {errors?.message && (
+            <p className="text-sm text-red-600 mt-1">{errors.message}</p>
           )}
         </div>
 
         {/* Status Feedback */}
-        {status.error && (
-          <p className="text-sm text-red-600 font-medium">{state.error}</p>
+        {status?.error && (
+          <p className="text-sm text-red-600 font-medium">{status.error}</p>
         )}
-        {status.success && (
-          <p className="text-sm text-emerald-600 font-medium">
-            {state.message}
+        {status?.success && (
+          <p className="text-sm text-emerald-950 font-medium">
+            {status.message}
           </p>
         )}
 
-        <div className="flex  gap-4">
-          <input type="checkbox" className="accent-emerald-100" />
-          <p className="text-gray-800 text-sm font-sans">
+        <div className="flex gap-4 items-center">
+          <input
+            id="newsletter"
+            name="newsletter"
+            type="checkbox"
+            checked={Boolean(values.newsletter)}
+            onChange={handleChange}
+            className="accent-emerald-100"
+          />
+          <label
+            htmlFor="newsletter"
+            className="text-gray-800 text-sm font-sans cursor-pointer"
+          >
             Yes, remember me in your news article update.
-          </p>
+          </label>
         </div>
 
         <button
