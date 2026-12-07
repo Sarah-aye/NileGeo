@@ -1,17 +1,8 @@
 "use client";
 
-// import { useActionState } from "react";
-// import useSubmitContactForm from "@/hooks/submitContactForm";
-import useSubmitContactForm from "@/hooks/useSubmitContactForm";
-// import { submitContactForm } from "@/actions/submitContactForm";
+import useSubmitContactForm from "@/hooks/useSubmitContactForm.js";
 
-// const initialState = { success: false, message: "", error: "" };
 export default function ContactForm() {
-  // const [state, formAction, isPending] = useActionState(
-  //   submitContactForm,
-  //   initialState,
-  // );
-
   const { values, errors, isPending, status, handleChange, submitContactForm } =
     useSubmitContactForm();
 
