@@ -40,7 +40,7 @@ export async function submitContactForm(prevState, formData) {
   // send notification to the team and replay to customer email in parallel
 
   try {
-    const response = await fetch("https://web3forms.com", {
+    const response = await fetch("https://api.web3forms.com/submit", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
