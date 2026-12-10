@@ -14,6 +14,7 @@ import {
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { useState } from "react";
 import ServiceHover from "../navbar-hover/services";
+import SearchBar from "./searchBar";
 
 export default function Navbar({ lang = "en", dict }) {
   const [isOpen, setIsOpen] = useState(null);
@@ -86,13 +87,14 @@ export default function Navbar({ lang = "en", dict }) {
           // onMouseEnter={() => setIsOpen(true)}
           // onMouseLeave={() => setIsOpen(false)}
         >
+          <SearchBar lang={lang} />
           <div
             className="relative h-full flex items-center px-2 hover:border-b-2 border-emerald-400"
             onMouseEnter={() => setIsOpen("services")}
             onMouseLeave={() => setIsOpen(null)}
           >
             <Link
-              href={`/${lang}#services`}
+              href={`/${lang}/services`}
               className="hover:text-emerald-400 transition-colors "
               // onFocus={() => setIsOpen(true)}
               aria-expanded={isOpen}
@@ -125,7 +127,7 @@ export default function Navbar({ lang = "en", dict }) {
             onMouseLeave={() => setIsOpen(null)}
           >
             <Link
-              href={`/${lang}#projects`}
+              href={`/${lang}/projects`}
               className="hover:text-emerald-400 transition-colors"
               aria-expanded={isOpen}
               aria-haspopup="projects"

@@ -29,8 +29,12 @@
   },
 
   "services": {
+    "eyebrow": "PRACTICE AREAS & CAPABILITIES",
     "title": "Our Professional Services",
     "subtitle": "Comprehensive engineering and geoscience solutions tailored for resilient water infrastructure.",
+    "heroImage": "/images/services-hero.jpg",
+    "ctaLabel": "Request Technical Consultation",
+    "ctaHref": "/en/contact",
     "items": {
       "boreholeDrilling": "Borehole Drilling",
       "gisRemoteSensing": "GIS and Remote Sensing",
@@ -42,71 +46,377 @@
       "surveying": "Surveying",
       "floodAnalysis": "Flood Analysis"
     },
+    "metrics": [
+      {
+        "label": "Core Practice Areas",
+        "count": "9+",
+        "detail": "Integrated geoscience, drilling, and civil engineering disciplines",
+        "icon": "layers"
+      },
+      {
+        "label": "Borehole Success Rate",
+        "count": "94%",
+        "detail": "Backed by pre-drilling geophysical & hydrogeological siting",
+        "icon": "droplets"
+      },
+      {
+        "label": "Max Drilling Depth",
+        "count": "450m",
+        "detail": "Deep aquifer exploration across complex basement rock formations",
+        "icon": "compass"
+      },
+      {
+        "label": "Quality Compliance",
+        "count": "WHO",
+        "detail": "Full physicochemical & bacteriological water testing standards",
+        "icon": "shield"
+      }
+    ],
+    "overviewHeading": "End-to-End Geoscience & Water Infrastructure Delivery",
+    "overviewParagraphs": [
+      "At NileGeo Solutions and Drilling Limited, we combine subsurface geophysical intelligence with heavy-duty civil execution to deliver sustainable water access across South Sudan and East Africa.",
+      "From initial remote-sensing aquifer mapping and Environmental Impact Assessments (EIA) to mechanized borehole drilling, solar-powered distribution networks, and flood-resilient civil works, every phase is engineered for long-term operational reliability."
+    ],
+    "highlights": [
+      {
+        "icon": "compass",
+        "title": "Hydrogeological & Geophysical Siting",
+        "description": "Vertical Electrical Sounding (VES) and satellite lineament analysis to pinpoint high-yield aquifers before mobilization."
+      },
+      {
+        "icon": "droplets",
+        "title": "Turnkey Water Supply & Solar Reticulation",
+        "description": "Design and installation of elevated storage tanks, distribution pipelines, and solar pumping stations."
+      },
+      {
+        "icon": "shield",
+        "title": "Environmental & Flood Risk Advisory",
+        "description": "Hydrological modeling, watershed flood analysis, and regulatory environmental compliance for infrastructure projects."
+      },
+      {
+        "icon": "chart",
+        "title": "Laboratory Water Quality Assurance",
+        "description": "Comprehensive aquifer yield pumping tests and water chemistry profiling to safeguard public health."
+      }
+    ],
     "menuItems": {
-      "heading-1-a": [
-        { "name": "one", "href": "#one-href-x" },
-        { "name": "two", "href": "#two-href-y" },
-        { "name": "three", "href": "#three-href-z" }
+      "Groundwater & Drilling": [
+        {
+          "name": "Borehole Drilling & Rehabilitation",
+          "href": "#borehole-drilling"
+        },
+        {
+          "name": "Hydrogeological & Geophysical Surveys",
+          "href": "#geological-services"
+        },
+        {
+          "name": "Aquifer Pumping Tests & Water Quality",
+          "href": "#water-quality"
+        }
       ],
-      "heading-2-b": [
-        { "name": "one", "href": "#one-href-q" },
-        { "name": "two", "href": "#two-href-r" },
-        { "name": "three", "href": "#three-href-s" }
+      "Infrastructure & Surveying": [
+        {
+          "name": "Water Supply & Reticulation Systems",
+          "href": "#water-supply"
+        },
+        {
+          "name": "Civil & Infrastructure Support",
+          "href": "#civil-infrastructure"
+        },
+        { "name": "Topographic & Engineering Surveying", "href": "#surveying" }
       ],
-      "heading-3-c": [
-        { "name": "one", "href": "#one-href-m" },
-        { "name": "two", "href": "#two-href-n" },
-        { "name": "three", "href": "#three-href-o" }
+      "Spatial & Environmental": [
+        {
+          "name": "GIS & Remote Sensing Mapping",
+          "href": "#gis-remote-sensing"
+        },
+        {
+          "name": "Watershed & Flood Risk Analysis",
+          "href": "#flood-analysis"
+        },
+        {
+          "name": "Environmental & Social Impact Consulting",
+          "href": "#environmental-consulting"
+        }
       ]
-    }
+    },
+    "articles": [
+      {
+        "tag": "Technical Insight",
+        "date": "Nov 2026",
+        "title": "Improving Borehole Yield Reliability in Fractured Basement Aquifers",
+        "summary": "How combining satellite remote sensing with multi-electrode resistivity imaging reduces dry-well risks in Central Equatoria.",
+        "image": "/images/article-geophysics.jpg",
+        "href": "#insight-aquifers",
+        "readMoreLabel": "Read Technical Brief"
+      },
+      {
+        "tag": "Engineering Standards",
+        "date": "Oct 2026",
+        "title": "Designing Solar-Powered Water Supply Networks for Off-Grid Communities",
+        "summary": "Key hydraulic modeling and storage sizing principles for resilient community and institutional water distribution.",
+        "image": "/images/article-solar-water.jpg",
+        "href": "#insight-solar",
+        "readMoreLabel": "Read Technical Brief"
+      },
+      {
+        "tag": "Climate Resilience",
+        "date": "Sep 2026",
+        "title": "GIS Hydrological Modeling for Seasonal Flood Mitigation in the Nile Basin",
+        "summary": "Using digital elevation models and rainfall-runoff simulations to protect roads, bridges, and urban drainage corridors.",
+        "image": "/images/article-flood.jpg",
+        "href": "#insight-flood",
+        "readMoreLabel": "Read Technical Brief"
+      }
+    ],
+    "bannerTitle": "Planning a Water Infrastructure or Geoscience Project?",
+    "bannerBody": "Consult with our hydrogeologists, surveyors, and civil engineers to scope your site investigation or drilling program.",
+    "bannerButton": "Schedule a Consultation",
+    "bannerHref": "/en/contact"
   },
 
   "about": {
+    "eyebrow": "INSTITUTIONAL PROFILE",
     "title": "What we are about",
     "subtitle": "Explore our mission, objectives, and mandates within the national and regional sphere.",
     "heading": "NileGeo Solutions and Drilling Limited",
     "subheading": "Managing Water, Securing the Future",
     "statement": "NileGeo Solutions and Drilling Ltd is a South Sudanese-based engineering and geoscience company specializing in groundwater development, borehole drilling, hydrogeological investigations, geophysical surveys, GIS and remote sensing, environmental consultancy, and water infrastructure solutions. We serve government entities, development partners, private sector clients, and communities across South Sudan and East Africa.",
+    "heroImage": "/images/about-hero.jpg",
+    "ctaLabel": "Partner With NileGeo",
+    "ctaHref": "/en/contact",
+    "metrics": [
+      {
+        "label": "Regional Presence",
+        "count": "10+",
+        "detail": "States and administrative areas served across South Sudan & East Africa",
+        "icon": "globe"
+      },
+      {
+        "label": "Client Sectors",
+        "count": "4",
+        "detail": "Government ministries, UN/NGO partners, private industry & communities",
+        "icon": "building"
+      },
+      {
+        "label": "Field & Technical Staff",
+        "count": "35+",
+        "detail": "Licensed hydrogeologists, GIS specialists, drillers, and civil engineers",
+        "icon": "check"
+      },
+      {
+        "label": "Safety & HSE Record",
+        "count": "100%",
+        "detail": "Strict adherence to environmental protection and site safety protocols",
+        "icon": "shield"
+      }
+    ],
+    "overviewHeading": "NileGeo Solutions and Drilling Limited",
+    "overviewParagraphs": [
+      "NileGeo Solutions and Drilling Ltd is a South Sudanese-based engineering and geoscience company specializing in groundwater development, borehole drilling, hydrogeological investigations, geophysical surveys, GIS and remote sensing, environmental consultancy, and water infrastructure solutions.",
+      "Guided by our mandate — Managing Water, Securing the Future — we bridge scientific rigor with practical field execution for government entities, humanitarian and development partners, private sector clients, and local communities across South Sudan and East Africa."
+    ],
+    "highlights": [
+      {
+        "icon": "globe",
+        "title": "National & Regional Mandate",
+        "description": "Advancing sustainable water security and climate-resilient infrastructure across South Sudan and the broader Nile Basin."
+      },
+      {
+        "icon": "shield",
+        "title": "Scientific & Ethical Governance",
+        "description": "Transparent reporting, accurate borehole logging, and strict compliance with national water and environmental regulations."
+      },
+      {
+        "icon": "building",
+        "title": "Institutional & Development Partnerships",
+        "description": "Trusted technical execution partner for public utilities, international NGOs, agricultural enterprises, and civil contractors."
+      },
+      {
+        "icon": "check",
+        "title": "Community-Centered Sustainability",
+        "description": "Training local water management committees and building durable systems designed for decades of service."
+      }
+    ],
     "menuItems": {
-      "heading-1-e": [
-        { "name": "one", "href": "#one-href-b" },
-        { "name": "two", "href": "#two-href-c" },
-        { "name": "three", "href": "#three-href-d" }
+      "Corporate Identity": [
+        { "name": "Mission, Vision & Core Values", "href": "#mission-vision" },
+        { "name": "Leadership & Technical Team", "href": "#leadership" },
+        { "name": "Health, Safety & Environment (HSE)", "href": "#hse-policy" }
       ],
-      "heading-2-f": [
-        { "name": "one", "href": "#one-href-e" },
-        { "name": "two", "href": "#two-href-f" },
-        { "name": "three", "href": "#three-href-g" }
-      ],
-      "heading-3-g": [
-        { "name": "one", "href": "#one-href-h" },
-        { "name": "two", "href": "#two-href-i" },
-        { "name": "three", "href": "#three-href-j" }
-      ]
-    }
-  },
-
-  "projects": {
-    "title": "Our projects so far",
-    "subtitle": "Projects are completed to the client's satisfaction and ease. explore the list of projects undertaken at NileGeo limited",
-    "menuItems": {
-      "heading-1-1": [
+      "Strategic Mandates": [
         {
-          "name": "one",
-          "href": "#one-href-1"
+          "name": "National Water Security Objectives",
+          "href": "#water-security"
         },
         {
-          "name": "two",
-          "href": "#two-hre-2"
+          "name": "Development & Humanitarian Partnerships",
+          "href": "#partnerships"
+        },
+        {
+          "name": "Quality Assurance & Standards",
+          "href": "#quality-standards"
         }
       ],
-      "heading-2-2": [
+      "Regional Footprint": [
+        { "name": "Juba Headquarters & Operations", "href": "#juba-hq" },
+        { "name": "South Sudan State Coverage", "href": "#state-coverage" },
+        { "name": "East Africa Regional Collaboration", "href": "#east-africa" }
+      ]
+    },
+    "articles": [
+      {
+        "tag": "Corporate Milestone",
+        "date": "Dec 2026",
+        "title": "Expanding Geophysical & Drilling Fleet Capacity in Juba",
+        "summary": "Investing in modern deep-well rotary rigs and digital logging equipment to accelerate rural and urban water access.",
+        "image": "/images/about-fleet.jpg",
+        "href": "#fleet-expansion",
+        "readMoreLabel": "Read Announcement"
+      },
+      {
+        "tag": "Sustainability Report",
+        "date": "Oct 2026",
+        "title": "Environmental Stewardship in Groundwater Extraction",
+        "summary": "How NileGeo monitors aquifer recharge rates and prevents over-abstraction in sensitive ecological zones.",
+        "image": "/images/about-environment.jpg",
+        "href": "#stewardship",
+        "readMoreLabel": "Read Report"
+      },
+      {
+        "tag": "Capacity Building",
+        "date": "Aug 2026",
+        "title": "Training Local Technicians for Long-Term Water System Maintenance",
+        "summary": "Equipping community operators with preventive maintenance skills for handpumps and solar submersible systems.",
+        "image": "/images/about-training.jpg",
+        "href": "#capacity-building",
+        "readMoreLabel": "Read Story"
+      }
+    ],
+    "bannerTitle": "Work With a Trusted East African Geoscience Partner",
+    "bannerBody": "Connect with our Juba headquarters to discuss institutional tenders, joint ventures, or technical advisory.",
+    "bannerButton": "Contact Our Office",
+    "bannerHref": "/en/contact"
+  },
+  "projects": {
+    "eyebrow": "TRACK RECORD & CASE STUDIES",
+    "title": "Our projects so far",
+    "subtitle": "Projects are completed to the client's satisfaction and ease. Explore the list of projects undertaken at NileGeo Limited.",
+    "heroImage": "/images/projects-hero.jpg",
+    "ctaLabel": "Request Full Project Portfolio",
+    "ctaHref": "/en/contact",
+    "metrics": [
+      {
+        "label": "Completed Boreholes",
+        "count": "180+",
+        "detail": "High-yield production and community boreholes drilled and commissioned",
+        "icon": "droplets"
+      },
+      {
+        "label": "People Served",
+        "count": "250K+",
+        "detail": "Estimated daily beneficiaries with clean, safe drinking water access",
+        "icon": "globe"
+      },
+      {
+        "label": "Geophysical & GIS Surveys",
+        "count": "120+",
+        "detail": "Hydrogeological assessments, flood studies, and topographic mappings",
+        "icon": "compass"
+      },
+      {
+        "label": "On-Time Delivery",
+        "count": "98%",
+        "detail": "Projects handed over within schedule and technical specifications",
+        "icon": "check"
+      }
+    ],
+    "overviewHeading": "Proven Field Execution Across Challenging Terrains",
+    "overviewParagraphs": [
+      "Every project undertaken by NileGeo Limited is executed with strict adherence to technical specifications, transparent reporting, and client satisfaction—even in remote or logistically demanding environments.",
+      "Our portfolio spans emergency humanitarian borehole drilling, municipal water supply networks, agricultural irrigation feasibility studies, and flood-risk mapping for major transport corridors."
+    ],
+    "highlights": [
+      {
+        "icon": "droplets",
+        "title": "Community & Institutional Boreholes",
+        "description": "Siting, drilling, casing, gravel-packing, and pump installation for schools, hospitals, and rural settlements."
+      },
+      {
+        "icon": "layers",
+        "title": "Urban & Peri-Urban Water Networks",
+        "description": "High-capacity motorized wells feeding elevated storage tanks and piped distribution systems."
+      },
+      {
+        "icon": "chart",
+        "title": "Flood & Watershed Assessments",
+        "description": "GIS mapping and drainage engineering studies supporting resilient road and civil infrastructure."
+      },
+      {
+        "icon": "shield",
+        "title": "Borehole Rehabilitation & Testing",
+        "description": "Camera inspection, air-lift flushing, step-drawdown pumping tests, and water quality certification."
+      }
+    ],
+    "menuItems": {
+      "Water Supply & Drilling": [
         {
-          "name": "one",
-          "href": "#two-href-a"
+          "name": "Central Equatoria Community Borehole Program",
+          "href": "#project-ceq-boreholes"
+        },
+        {
+          "name": "Juba Peri-Urban Solar Water Reticulation",
+          "href": "#project-juba-solar"
+        },
+        {
+          "name": "Healthcare & School WASH Infrastructure",
+          "href": "#project-wash"
+        }
+      ],
+      "Surveys & Environmental": [
+        {
+          "name": "Nile Corridor Flood Risk & GIS Mapping",
+          "href": "#project-flood-gis"
+        },
+        {
+          "name": "Hydrogeological Baseline & Water Quality Audits",
+          "href": "#project-hydro-audit"
         }
       ]
-    }
+    },
+    "articles": [
+      {
+        "tag": "Case Study • Water Supply",
+        "date": "2026",
+        "title": "Multi-Village Solar Water Supply System in Central Equatoria",
+        "summary": "Drilling three high-yield production boreholes and constructing a 100,000-liter elevated tank serving 18,000 residents.",
+        "image": "/images/project-case-1.jpg",
+        "href": "#case-central-equatoria",
+        "readMoreLabel": "View Case Study"
+      },
+      {
+        "tag": "Case Study • GIS & Flood",
+        "date": "2026",
+        "title": "Watershed & Flood Vulnerability Assessment for Highway Infrastructure",
+        "summary": "Remote sensing terrain analysis and culvert sizing recommendations across 85 km of critical transport corridor.",
+        "image": "/images/project-case-2.jpg",
+        "href": "#case-flood-corridor",
+        "readMoreLabel": "View Case Study"
+      },
+      {
+        "tag": "Case Study • Rehabilitation",
+        "date": "2025",
+        "title": "Rapid Borehole Rehabilitation & Water Quality Certification Program",
+        "summary": "Restoring 45 non-functional water points through geophysical diagnostics, flushing, and WHO-standard water testing.",
+        "image": "/images/project-case-3.jpg",
+        "href": "#case-rehab",
+        "readMoreLabel": "View Case Study"
+      }
+    ],
+    "bannerTitle": "Have a Project Tender or Site Investigation Ready?",
+    "bannerBody": "Request our complete project track record, equipment schedule, and technical credentials.",
+    "bannerButton": "Request Portfolio",
+    "bannerHref": "/en/contact"
   },
 
   "footer": {

@@ -42,7 +42,7 @@ export default function ContactForm() {
               type="text"
               value={values.firstName ?? ""}
               onChange={handleChange}
-              className="w-full border border-white rounded-full bg-emerald-900 p-2 text-white font-sans text-xl"
+              className="w-full border border-white rounded-full bg-emerald-900/50 p-2 text-white font-sans text-xl"
             />
             {errors?.firstName && (
               <p className="text-sm text-red-600 mt-1">{errors.firstName}</p>
@@ -66,7 +66,7 @@ export default function ContactForm() {
               type="text"
               value={values.lastName ?? ""}
               onChange={handleChange}
-              className="w-full border border-white rounded-full bg-emerald-900 p-2 text-white font-sans text-xl"
+              className="w-full border border-white rounded-full bg-emerald-900/50 p-2 text-white font-sans text-xl"
             />
             {errors?.lastName && (
               <p className="text-sm text-red-600 mt-1">{errors.lastName}</p>
@@ -91,7 +91,7 @@ export default function ContactForm() {
             type="email"
             value={values.email ?? ""}
             onChange={handleChange}
-            className="w-full border border-white rounded-full bg-emerald-900 p-2 text-white font-sans text-xl"
+            className="w-full border border-white rounded-full bg-emerald-900/50 p-2 text-white font-sans text-xl"
           />
           {errors?.email && (
             <p className="text-sm text-red-600 mt-1">{errors.email}</p>
@@ -115,7 +115,7 @@ export default function ContactForm() {
             rows={4}
             value={values.message ?? ""}
             onChange={handleChange}
-            className="w-full border border-white rounded-md bg-emerald-900 p-2 text-white font-sans text-xl"
+            className="w-full border border-white rounded-md bg-emerald-900/50 p-2 text-white font-sans text-xl"
           />
           {errors?.message && (
             <p className="text-sm text-red-600 mt-1">{errors.message}</p>
@@ -152,7 +152,7 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={isPending}
-          className="w-full border border-white rounded-full bg-emerald-900 p-2 text-white font-sans text-md disabled:opacity-50 transition-colors hover:cursor-pointer"
+          className="w-full border border-white rounded-full bg-emerald-900/50 p-2 text-white font-sans text-md disabled:opacity-50 transition-colors hover:cursor-pointer"
         >
           {isPending ? "Sending..." : "Submit Message"}
         </button>
