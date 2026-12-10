@@ -3,11 +3,11 @@ import ContactForm from "@/components/ui/contactForm";
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen w-full bg-emerald-100 flex flex-col lg:flex-row items-stretch justify-between">
+    <div className="min-h-screen w-full bg-sky-50/60 flex flex-col lg:flex-row items-stretch justify-between">
       {/* Left Column: Heading + Contact Form */}
-      <div className="w-full lg:w-1/2 bg-emerald-100 flex flex-col justify-center px-6 py-12 lg:px-12">
+      <div className="w-full lg:w-1/2 bg-sky-50 flex flex-col justify-center px-6 py-12 lg:px-12">
         <Heading
-          item="Let us connect"
+          item="Connect with us"
           contactInfo="We are delighted to connect with you. Please fill the form below and we shall get back to you as soon as possible."
         />
         <ContactForm />

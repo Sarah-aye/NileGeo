@@ -1,5 +1,6 @@
 {
   "company": "NileGeo Solutions & Drilling Ltd",
+  "logo": "/images/Firefly_RemoveBackground.png",
   "tagline": "Groundwater Exploration & Management",
   "heroTitle": "Advanced Groundwater Exploration & Drilling Services",
   "heroSubtitle": "Precision hydrogeophysical surveying, borehole drilling, and sustainable water management across East Africa.",
@@ -32,7 +33,7 @@
     "eyebrow": "PRACTICE AREAS & CAPABILITIES",
     "title": "Our Professional Services",
     "subtitle": "Comprehensive engineering and geoscience solutions tailored for resilient water infrastructure.",
-    "heroImage": "/images/services-hero.jpg",
+    "heroImage": "/images/Firefly_RemoveBackground.png",
     "ctaLabel": "Request Technical Consultation",
     "ctaHref": "/en/contact",
     "items": {

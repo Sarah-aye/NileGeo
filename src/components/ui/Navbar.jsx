@@ -15,6 +15,7 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { useState } from "react";
 import ServiceHover from "../navbar-hover/services";
 import SearchBar from "./searchBar";
+import Image from "next/image";
 
 export default function Navbar({ lang = "en", dict }) {
   const [isOpen, setIsOpen] = useState(null);
@@ -52,33 +53,43 @@ export default function Navbar({ lang = "en", dict }) {
         // onMouseLeave={() => setIsOpen(false)}
       >
         {/* Brand Title / Logo */}
-        <Link href={`/${lang}`} className="flex flex-col">
-          <span className="font-extrabold text-lg text-white tracking-wide">
-            {isArabic ? (
-              <>
-                <span className="text-white">نايل</span>{" "}
-                <span className="text-emerald-400">جيو</span>
-                <span className="text-slate-400 font-normal text-xs mx-1">
-                  |
-                </span>
-                <span className="text-white">Nile</span>
-                <span className="text-emerald-400">Geo</span>
-              </>
-            ) : (
-              <>
-                <span className="text-white">Nile</span>
-                <span className="text-emerald-400">Geo</span>
-                <span className="text-slate-400 font-normal text-xs mx-1">
-                  |
-                </span>
-                <span className="text-emerald-400">نايل</span>{" "}
-                <span className="text-white">جيو</span>
-              </>
-            )}
-          </span>
-          <span className="text-[10px] text-slate-400 tracking-widest uppercase">
-            {isArabic ? "المحدودة" : "Solutions & Drilling Ltd"}
-          </span>
+        <Link href={`/${lang}`} className="flex items-center gap-2">
+          <Image
+            src={dict.logo ?? "/images/logo.png"} // Update to your actual logo file path in /public
+            alt="NileGeo Solutions & Drilling Ltd Logo"
+            width={40}
+            height={40}
+            priority
+            className="h-10 w-10 object-contain shrink-0"
+          />
+          <div className="flex flex-col">
+            <span className="font-extrabold text-lg text-white tracking-wide">
+              {isArabic ? (
+                <>
+                  <span className="text-white">نايل</span>{" "}
+                  <span className="text-emerald-400">جيو</span>
+                  <span className="text-slate-400 font-normal text-xs mx-1">
+                    |
+                  </span>
+                  <span className="text-white">Nile</span>
+                  <span className="text-emerald-400">Geo</span>
+                </>
+              ) : (
+                <>
+                  <span className="text-white">Nile</span>
+                  <span className="text-emerald-400">Geo</span>
+                  <span className="text-slate-400 font-normal text-xs mx-1">
+                    |
+                  </span>
+                  <span className="text-emerald-400">نايل</span>{" "}
+                  <span className="text-white">جيو</span>
+                </>
+              )}
+            </span>
+            <span className="text-[10px] text-slate-400 tracking-widest uppercase">
+              {isArabic ? "المحدودة" : "Solutions & Drilling Ltd"}
+            </span>
+          </div>
         </Link>
 
         {/* Desktop Navigation */}
@@ -255,15 +266,21 @@ export default function Navbar({ lang = "en", dict }) {
               className="bg-navy text-white border-slate-800"
             >
               <div className="flex flex-col gap-6 mt-8 text-lg font-medium">
-                <Link href={`/${lang}#services`}>
+                <Link href={`/${lang}/services`}>
                   {isArabic ? "الخدمات" : "Services"}
                 </Link>
-                <Link href={`/${lang}#projects`}>
+                <Link href={`/${lang}/projects`}>
                   {isArabic ? "المشاريع" : "Projects"}
                 </Link>
-                <Link href={`/${lang}#about`}>
+                <Link href={`/${lang}/about`}>
                   {isArabic ? "عن الشركة" : "About"}
                 </Link>
+                <Button
+                  className="bg-navy hover:bg-navy-hover text-white border border-slate-600 shadow-sm cursor-pointer"
+                  onClick={() => router.push("/contact")}
+                >
+                  {isArabic ? "تواصل معنا" : "Contact Us"}
+                </Button>
 
                 <div className="pt-4 border-t border-slate-800 flex flex-col gap-3">
                   <Button

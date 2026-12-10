@@ -7,11 +7,11 @@ export default function ContactForm() {
     useSubmitContactForm();
 
   return (
-    <div className="w-full h-auto p-10 bg-emerald-500/70 rounded-md">
+    <div className="w-full h-auto p-6 sm:p-10 bg-gradient-to-br from-slate-950 via-blue-950 to-emerald-950 border border-emerald-500/20 shadow-xl rounded-md">
       <form
         onSubmit={submitContactForm}
         noValidate
-        className="flex flex-col gap-4 w-full max-w-xl mx-auto "
+        className="flex flex-col gap-4 sm:gap-5 w-full max-w-xl mx-auto"
       >
         {/* Hidden Honeypot Anti-Spam Field */}
         <input
@@ -24,14 +24,14 @@ export default function ContactForm() {
           autoComplete="off"
         />
 
-        <div className="flex w-full gap-4 ">
+        <div className="flex flex-col sm:flex-row w-full gap-4">
           <div className="flex flex-col gap-2 w-full">
             <label
               htmlFor="firstName"
-              className="inline-block text-gray-800 text-sm font-sans font-medium px-2"
+              className="inline-block text-slate-200 text-xs sm:text-sm font-sans font-medium px-2"
             >
               First Name
-              <span className="text-red-600 ms-1" aria-hidden="true">
+              <span className="text-red-400 ms-1" aria-hidden="true">
                 *
               </span>
             </label>
@@ -42,20 +42,22 @@ export default function ContactForm() {
               type="text"
               value={values.firstName ?? ""}
               onChange={handleChange}
-              className="w-full border border-white rounded-full bg-emerald-900/50 p-2 text-white font-sans text-xl"
+              className="w-full border border-emerald-500/40 focus:border-emerald-400 focus:outline-none rounded-full bg-white/10 px-4 py-2 sm:py-2.5 text-white font-sans text-base sm:text-lg"
             />
             {errors?.firstName && (
-              <p className="text-sm text-red-600 mt-1">{errors.firstName}</p>
+              <p className="text-xs sm:text-sm text-red-400 mt-1 px-2">
+                {errors.firstName}
+              </p>
             )}
           </div>
 
           <div className="flex flex-col gap-2 w-full">
             <label
               htmlFor="lastName"
-              className="inline-block text-gray-800 text-sm font-sans font-medium px-2"
+              className="inline-block text-slate-200 text-xs sm:text-sm font-sans font-medium px-2"
             >
               Last Name
-              <span className="text-red-600 ms-1" aria-hidden="true">
+              <span className="text-red-400 ms-1" aria-hidden="true">
                 *
               </span>
             </label>
@@ -66,10 +68,12 @@ export default function ContactForm() {
               type="text"
               value={values.lastName ?? ""}
               onChange={handleChange}
-              className="w-full border border-white rounded-full bg-emerald-900/50 p-2 text-white font-sans text-xl"
+              className="w-full border border-emerald-500/40 focus:border-emerald-400 focus:outline-none rounded-full bg-white/10 px-4 py-2 sm:py-2.5 text-white font-sans text-base sm:text-lg"
             />
             {errors?.lastName && (
-              <p className="text-sm text-red-600 mt-1">{errors.lastName}</p>
+              <p className="text-xs sm:text-sm text-red-400 mt-1 px-2">
+                {errors.lastName}
+              </p>
             )}
           </div>
         </div>
@@ -77,10 +81,10 @@ export default function ContactForm() {
         <div className="flex flex-col gap-2">
           <label
             htmlFor="email"
-            className="inline-block text-gray-800 text-sm font-sans font-medium px-2"
+            className="inline-block text-slate-200 text-xs sm:text-sm font-sans font-medium px-2"
           >
             Email
-            <span className="text-red-600 ms-1" aria-hidden="true">
+            <span className="text-red-400 ms-1" aria-hidden="true">
               *
             </span>
           </label>
@@ -91,20 +95,22 @@ export default function ContactForm() {
             type="email"
             value={values.email ?? ""}
             onChange={handleChange}
-            className="w-full border border-white rounded-full bg-emerald-900/50 p-2 text-white font-sans text-xl"
+            className="w-full border border-emerald-500/40 focus:border-emerald-400 focus:outline-none rounded-full bg-white/10 px-4 py-2 sm:py-2.5 text-white font-sans text-base sm:text-lg"
           />
           {errors?.email && (
-            <p className="text-sm text-red-600 mt-1">{errors.email}</p>
+            <p className="text-xs sm:text-sm text-red-400 mt-1 px-2">
+              {errors.email}
+            </p>
           )}
         </div>
 
         <div className="flex flex-col gap-2">
           <label
             htmlFor="message"
-            className="inline-block text-gray-800 text-sm font-sans font-medium px-2"
+            className="inline-block text-slate-200 text-xs sm:text-sm font-sans font-medium px-2"
           >
             Tell us how we can help.
-            <span className="text-red-600 ms-1" aria-hidden="true">
+            <span className="text-red-400 ms-1" aria-hidden="true">
               *
             </span>
           </label>
@@ -115,35 +121,39 @@ export default function ContactForm() {
             rows={4}
             value={values.message ?? ""}
             onChange={handleChange}
-            className="w-full border border-white rounded-md bg-emerald-900/50 p-2 text-white font-sans text-xl"
+            className="w-full border border-emerald-500/40 focus:border-emerald-400 focus:outline-none rounded-xl bg-white/10 p-3 sm:p-4 text-white font-sans text-base sm:text-lg"
           />
           {errors?.message && (
-            <p className="text-sm text-red-600 mt-1">{errors.message}</p>
+            <p className="text-xs sm:text-sm text-red-400 mt-1 px-2">
+              {errors.message}
+            </p>
           )}
         </div>
 
         {/* Status Feedback */}
         {status?.error && (
-          <p className="text-sm text-red-600 font-medium">{status.error}</p>
+          <p className="text-xs sm:text-sm text-red-400 font-medium px-2">
+            {status.error}
+          </p>
         )}
         {status?.success && (
-          <p className="text-sm text-emerald-950 font-medium">
+          <p className="text-xs sm:text-sm text-emerald-400 font-medium px-2">
             {status.message}
           </p>
         )}
 
-        <div className="flex gap-4 items-center">
+        <div className="flex gap-3 sm:gap-4 items-start sm:items-center px-1">
           <input
             id="newsletter"
             name="newsletter"
             type="checkbox"
             checked={Boolean(values.newsletter)}
             onChange={handleChange}
-            className="accent-emerald-100"
+            className="mt-1 sm:mt-0 accent-emerald-500 shrink-0"
           />
           <label
             htmlFor="newsletter"
-            className="text-gray-800 text-sm font-sans cursor-pointer"
+            className="text-slate-200 text-xs sm:text-sm font-sans cursor-pointer leading-snug"
           >
             Yes, remember me in your news article update.
           </label>
@@ -152,7 +162,7 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={isPending}
-          className="w-full border border-white rounded-full bg-emerald-900/50 p-2 text-white font-sans text-md disabled:opacity-50 transition-colors hover:cursor-pointer"
+          className="w-full border border-emerald-400/50 rounded-full bg-white/10 hover:bg-emerald-400 py-2.5 sm:py-3 px-4 text-white font-sans font-semibold text-sm sm:text-base disabled:opacity-50 transition-colors cursor-pointer"
         >
           {isPending ? "Sending..." : "Submit Message"}
         </button>
