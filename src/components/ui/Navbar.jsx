@@ -116,7 +116,8 @@ export default function Navbar({ lang = "en", dict }) {
                   items={items}
                   title={dict.services?.title ?? ""}
                   body={dict.services?.subtitle ?? ""}
-                  btnText="services"
+                  btnText={lang === "en" ? "Services" : "الخدمات"}
+                  lang={lang}
                 />
               </div>
             )}
@@ -148,7 +149,8 @@ export default function Navbar({ lang = "en", dict }) {
                   items={projects}
                   title={dict.projects?.title ?? ""}
                   body={dict.projects?.subtitle ?? ""}
-                  btnText="projects"
+                  btnText={lang === "en" ? "Projects" : "المشاريع"}
+                  lang={lang}
                 />
               </div>
             )}
@@ -183,7 +185,8 @@ export default function Navbar({ lang = "en", dict }) {
                   items={about}
                   title={dict.about?.title ?? ""}
                   body={dict.about?.subtitle ?? ""}
-                  btnText="objectives"
+                  btnText={lang === "en" ? "Objectives" : "الأهداف"}
+                  lang={lang}
                 />
               </div>
             )}
